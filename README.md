@@ -1,28 +1,31 @@
 <h1 align="center">Hi there, I'm Emmanuel 👋</h1>
 
 <p align="center">
-  Software Engineer building reliable systems and useful web products
+  Software Engineer • Node.js, Go & TypeScript • Backend and Web
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-I work across business messaging, healthcare, and real-time applications. My recent work includes modernizing backend services with Go and event-driven architecture, and building product experiences with TypeScript and Next.js.
+I build APIs, backend services, real-time applications, and the interfaces around them.
 
-- **Languages:** Go, TypeScript, JavaScript, Python
-- **Frontend:** Next.js, React, Tailwind CSS
-- **Backend & data:** Node.js, Express, PostgreSQL, MySQL, MongoDB, Redis
-- **Messaging & infrastructure:** Redpanda, Kafka, BullMQ, Docker, Kubernetes, Argo CD
-- **Cloud:** AWS, DigitalOcean, Nobus
+- **Languages:** TypeScript, JavaScript, Go, Python
+- **Frontend:** Next.js, React, Tailwind CSS, Ant Design
+- **Backend:** Node.js, Express, REST APIs, WebSockets, Socket.IO
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis/Valkey
+- **Messaging & jobs:** Redpanda, Kafka-compatible events, BullMQ
+- **Infrastructure:** Docker, Kubernetes, Argo CD, AWS, DigitalOcean, Nobus
 
 ---
 
-### 🚀 What I’m Working On
+### 🛠️ What I’ve Worked On
 
-- Strengthening TrackSend’s messaging platform and campaign workflows
-- Building healthcare workflows for ClariMed
-- Developing PulpitBridge, which helps operators find scripture during live talks and send reviewed passages to FreeShow
+- Built and maintained Node.js services for messaging APIs, campaign processing, and delivery reporting.
+- Developed a Node.js conversation inbox with real-time updates and a bot framework for predefined conversation flows.
+- Refactored backend services in Go, simplifying service boundaries and using Redpanda events for communication between services.
+- Built real-time speech processing and semantic search workflows with Python, WebSockets, FAISS, and ONNX Runtime.
+- Developed web interfaces with TypeScript and Next.js.
 
 ---
 
